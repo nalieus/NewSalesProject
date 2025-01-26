@@ -1,4 +1,4 @@
-# reimagined
+# NewSalesProject
 Xamarin.Formsの練習用に作成したサンプル的なアプリです。
 
 ## [AddAdMobBannerSample](https://github.com/t-miyake/scratch-realtime/tree/master/AddAdMobBannerSample)
